@@ -1,6 +1,5 @@
 # CameraSetterPro
-
-**Author:** KuRnTa  
+  
 **Target Game:** Hatsune Miku: Project DIVA Mega Mix+ (Steam `v1.03`)
 
 A [DivaModLoader](https://github.com/blueskythlikesclouds/DivaModLoader) native C++ plugin providing an **in-game Chinese Dear ImGui camera studio**, **Mouse + WASD flight freecam**, **performer tracking (`P1`–`P6`)**, **dynamic sine oscillation**, **FakeVR**, **DSC effects**, and **UTF-8 preset management** with automatic migration from `CameraSetterMMP.ini`.
