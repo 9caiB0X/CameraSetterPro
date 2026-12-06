@@ -1,0 +1,17 @@
+bin/
+obj/
+build/
+release/
+*.zip
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.dll
+*.exe
+*.log
+*.ini
+*.map
+.vs/
+.vscode/

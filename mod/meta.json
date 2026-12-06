@@ -1,0 +1,6 @@
+{
+  "name": "CameraSetterPro",
+  "version": "1.0.0",
+  "author": "KuRnTa",
+  "description": "In-game Dear ImGui Chinese camera studio: Mouse+WASD freecam, PV/performer tracking, oscillation, FakeVR, UI/DOF toggles and DSC effects."
+}

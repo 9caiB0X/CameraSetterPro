@@ -1,0 +1,9 @@
+enabled = true
+name = "CameraSetterPro"
+description = "In-game Dear ImGui Chinese camera studio: Mouse+WASD freecam, PV/performer tracking, oscillation, FakeVR, UI/DOF toggles and DSC effects."
+version = "1.0.0"
+date = "06.12.2026"
+author = "KuRnTa"
+
+dll = ["CameraSetterPro.dll"]
+include = ["."]
